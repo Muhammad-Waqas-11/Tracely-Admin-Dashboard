@@ -53,6 +53,7 @@ export interface SupportReply {
   subject: string;
   body: string;
   sentAt: string;
+  direction: 'Admin' | 'Customer';
 }
 
 export interface SupportRequest {
@@ -63,6 +64,7 @@ export interface SupportRequest {
   message: string;
   createdAt: string;
   isRead: boolean;
+  lastActivityAt: string;
   replies: SupportReply[];
 }
 
